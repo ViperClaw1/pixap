@@ -52,3 +52,6 @@ tmp-*
 
 # local tooling (embedded repo)
 antivibe/
+
+# scripts
+scripts/
